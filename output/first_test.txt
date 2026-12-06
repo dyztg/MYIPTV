@@ -1,5 +1,5 @@
 更新时间,#genre#
-20261206 18:10:52,https://cdn.jsdelivr.net/gh/walke2019/MYIPTV@main/output/ad/ad.mp4
+20261206 20:57:45,https://cdn.jsdelivr.net/gh/walke2019/MYIPTV@main/output/ad/ad.mp4
 
 🍓央视频道#genre#
 CCTV-2,http://74.91.26.218:82/live/cctv2hd.m3u8
