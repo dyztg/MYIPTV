@@ -715,8 +715,9 @@ CCTV-1/CCTV1
 
 
 
+
 ## 最新更新信息
-更新时间：2026-12-15 04:31:07
+更新时间：2026-12-16 08:05:43
 
 ### 可用文件
 - M3U格式：[`result.m3u`](https://raw.githubusercontent.com/dyztg/MYIPTV/main/output/result.m3u)
